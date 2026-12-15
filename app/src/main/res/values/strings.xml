@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Henaura</string>
+    <string name="offline_title">You\'re offline</string>
+    <string name="offline_message">Check your internet connection to continue browsing Amazon.in.</string>
+    <string name="error_title">Unable to load page</string>
+    <string name="retry">Retry</string>
+    <string name="go_home">Go to Amazon.in</string>
+    <string name="loading_store">Loading Amazon.in…</string>
+    <string name="no_app_found">No app found to handle this link</string>
+    <string name="download_started">Opening download…</string>
+</resources>
